@@ -1,0 +1,14 @@
+{
+  "name": "ADITYA AI - Offline Study Assistant",
+  "short_name": "ADITYA AI",
+  "description": "ADITYA FOUNDATION CLASSES educational assistant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071326",
+  "theme_color": "#08152d",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}
